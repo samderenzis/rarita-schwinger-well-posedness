@@ -20,7 +20,7 @@ For a charged, massive spin-3/2 (Rarita–Schwinger) field with Pauli coupling, 
 
 📄 **Paper:** [version 2 (PDF)](paper/main.pdf), with its [LaTeX source](paper/), also on [rxiVerse:2611.0051](https://rxiverse.org/abs/2611.0051) · AI-reviewed only, not peer reviewed · 🔖 **DOI:** [10.5281/zenodo.24413647](https://doi.org/10.5281/zenodo.24413647)
 
-🧭 **Follow-up work** on whether the witness is isolated ([ROADMAP §2](ROADMAP.md#2-is-the-witness-isolated-or-part-of-a-family)) is in a separate, exploratory repository: [rarita-schwinger-off-slice](https://github.com/samderenzis/rarita-schwinger-off-slice). Nothing there is part of this result. Exact-arithmetic certificates for the off-slice symbol, with an independent verifier (AI-reviewed only), are in a second repository: [rarita-schwinger-off-slice-certificates](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates).
+🧭 **Follow-up work** on whether the witness is isolated ([ROADMAP §2](ROADMAP.md#2-is-the-witness-isolated-or-part-of-a-family)) is in a separate, exploratory repository: [rarita-schwinger-off-slice](https://github.com/samderenzis/rarita-schwinger-off-slice). Nothing there is part of this result. Exact-arithmetic certificates for the off-slice symbol, with an independent verifier (AI-reviewed only), are in a second repository: [rarita-schwinger-off-slice-certificates](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates). Its Stage B0 (2026-11-29) certifies two hypotheses of Theorem 4.4 (det S⁰ ≠ 0 and an explicit Jordan chain) at four off-slice points; this does not extend the theorem.
 
 ## In plain terms
 
